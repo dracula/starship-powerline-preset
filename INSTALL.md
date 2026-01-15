@@ -6,7 +6,7 @@ This config also assumes you have a Nerd Font installed per the Starship install
 
 #### Install manually
 
-Download using the [GitHub `.zip` download](https://github.com/dracula/foobar/archive/main.zip) option and unzip them.
+Download using the [GitHub `.zip` download](https://github.com/dracula/starship-powerline-preset/archive/main.zip) option and unzip them.
 
 #### Activating theme
 
