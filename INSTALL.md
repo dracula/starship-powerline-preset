@@ -1,6 +1,6 @@
-### [Starship Powerline Preset](https://starship.rs/presets/)
+### [Starship Powerline Preset](https://starship.rs/presets)
 
-This preset is heavily inspired by the Catppuccin Powerline and Pastel Powerline presets.
+> This preset is heavily inspired by the Catppuccin Powerline and Pastel Powerline presets.
 
 This config also assumes you have a Nerd Font installed per the Starship installation guide.
 
@@ -14,7 +14,8 @@ To start with a new config:
 
 1. Make a backup of ~/.config/starship.toml
 
-```cp ~/.config/starship.toml ~/.config/starship.toml.bak2
+```bash
+cp ~/.config/starship.toml ~/.config/starship.toml.bak2
 ```
 
 2. Copy downloaded `starship.toml` to `~/.config/starship.toml`. Replace the file if it currently exists.

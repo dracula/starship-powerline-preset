@@ -1,20 +1,20 @@
-# Dracula for [Starship Powerline Preset](https://starship.rs/presets/)
+# Dracula for [Starship Powerline Preset](https://starship.rs/presets)
 
-> A dark theme for [Starship Powerline Preset](https://starship.rs/presets/).
+> A dark theme for [Starship Powerline Preset](https://starship.rs/presets).
 
 ![Screenshot](./screenshot.png)
 
 ## Install
 
-All instructions can be found at [draculatheme.com/](https://draculatheme.com/foobar).
+All instructions can be found at [draculatheme.com/](https://draculatheme.com/starship-powerline-preset).
 
 ## Team
 
-This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/gillberg1111/Dracula-for-Starship-Powerline-Preset/graphs/contributors).
+This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/starship-powerline-preset/graphs/contributors).
 
 | [![Jake Graves](https://github.com/gillberg1111.png?size=100)](https://github.com/gillberg1111) |
-| --------------------------------------------------------------------------------- |
-| [Jake Graves](https://github.com/gillberg1111)                                           |
+| ----------------------------------------------------------------------------------------------- |
+| [Jake Graves](https://github.com/gillberg1111)                                                  |
 
 ## Community
 
